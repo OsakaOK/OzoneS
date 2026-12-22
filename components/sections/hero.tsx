@@ -44,7 +44,7 @@ export function Hero() {
         >
           <Link
             href="/projects"
-            className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-accent/20 transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/30"
+            className="rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-background shadow-lg shadow-accent/20 transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/30"
           >
             View Projects
           </Link>

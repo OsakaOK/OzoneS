@@ -47,7 +47,7 @@ export default function ProjectsPage() {
                       href={project.demo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-sm font-medium text-white transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/30"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-sm font-medium text-background transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-accent/30"
                     >
                       Live
                       <ExternalLink className="size-4" />
